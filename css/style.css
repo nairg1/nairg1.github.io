@@ -772,8 +772,8 @@ main { padding-top: calc(var(--nav-height) + 40px); }
     font-size: 12px;
     font-style: italic;
     color: var(--text-tertiary);
-    margin: -6px 0 10px;
-    line-height: 1.5;
+    margin: -4px 0 8px;
+    line-height: 1.4;
 }
 .pub-authors sup,
 .pub-note sup {
