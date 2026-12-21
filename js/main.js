@@ -75,6 +75,20 @@ document.querySelectorAll('[data-lightbox]').forEach(el => {
     });
 });
 
+// Every publication figure opens full size in the lightbox.
+document.querySelectorAll('.pub-thumb').forEach(img => {
+    const open = () => openLightbox(img.currentSrc || img.src, img.alt);
+    img.tabIndex = 0;
+    img.setAttribute('role', 'button');
+    img.addEventListener('click', open);
+    img.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            open();
+        }
+    });
+});
+
 if (lightbox) {
     lightbox.addEventListener('click', (e) => {
         if (e.target === lightbox) closeLightbox();
