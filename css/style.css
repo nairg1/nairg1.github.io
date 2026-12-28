@@ -1115,6 +1115,27 @@ footer {
 }
 .scroll-top svg { width: 20px; height: 20px; }
 
+/* ── CV ── */
+.cv-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+.cv-header .section-title { margin-bottom: 0; }
+.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.cv-viewer {
+    display: block;
+    width: 100%;
+    height: 85vh;
+    min-height: 600px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+}
+
 /* ── Mobile ── */
 @media (max-width: 640px) {
     .section { padding: 40px 16px; }
@@ -1177,6 +1198,9 @@ footer {
     .pub-title { font-size: 15px; }
     .pub-links { flex-direction: column; }
     .pub-links .scholar-link { justify-content: center; }
+
+    /* CV */
+    .cv-viewer { display: none; }
 
     /* Skills */
     #skills .skills-tags { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
